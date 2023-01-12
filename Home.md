@@ -1,1 +1,1 @@
-Welcome to the APS wiki!
+- [BAEKJOON Guide](https://github.com/InzoJandi/APS/wiki/BAEKJOON-Guide)
